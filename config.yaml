@@ -1,0 +1,15 @@
+scan_duration: 60   # seconds
+wifi_interface: wlan0mon
+bluetooth_scan_time: 30
+
+rssi_min: -90
+rssi_max: -20
+
+cluster_time_window: 15
+cluster_rssi_diff: 8
+
+calibration_factor: 1.2
+
+density_thresholds:
+  low: 20
+  medium: 60
